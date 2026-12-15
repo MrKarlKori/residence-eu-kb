@@ -1,0 +1,89 @@
+{
+  "appTitle": "Knowledge Base",
+  "appSubtitle": "EU Residence Permit in Poland",
+  "pocBadge": "2026",
+  "nav": {
+    "mainAria": "Main navigation",
+    "mobileAria": "Mobile navigation",
+    "home": "Overview & Roadmap",
+    "laws": "Criteria & Laws",
+    "preparations": "Preparations & Payments",
+    "mos": "Submitting in MOS",
+    "urzad": "Dealing with Urząd",
+    "faq": "FAQ",
+    "stats": "Statistics",
+    "glossary": "Glossary & Templates",
+    "about": "About"
+  },
+  "search": {
+    "placeholder": "Search knowledge base (B1, MOS, 640, US-7, ponaglenie...)",
+    "noResults": "No results for \"{{query}}\"",
+    "resultsCount": "Found: {{count}}",
+    "resultsTruncated": "Showing {{shown}} of {{total}}",
+    "clear": "Clear search",
+    "sections": {
+      "laws": "Criteria & Laws",
+      "preparations": "Preparations",
+      "mos": "MOS Submission",
+      "urzad": "Urząd",
+      "faq": "FAQ",
+      "glossary": "Glossary"
+    }
+  },
+  "language": {
+    "label": "Interface language",
+    "ru": "RU",
+    "en": "EN",
+    "fallbackNote": "UI shell switched to English; article bodies currently fall back to Russian (full translations planned later)."
+  },
+  "labels": {
+    "verifiedAt": "Verified {{date}}",
+    "officialSummary": "Statutory text",
+    "lawOriginalPl": "Original (PL)",
+    "lawTranslated": "Translation (EN)",
+    "toggleAllLawsToPl": "All laws: Original (PL)",
+    "toggleAllLawsToRu": "All laws: Translation (EN)",
+    "humanExplanation": "In plain terms",
+    "communityPractice": "Anonymized community practice",
+    "change2025Notice": "2025–2026 Rule Update",
+    "copyLink": "Copy link",
+    "copied": "Copied",
+    "copyFailed": "Copy failed",
+    "copyTemplate": "Copy template",
+    "copyTitle": "Copy title",
+    "resetChecklist": "Reset checklist",
+    "required": "Required",
+    "recommended": "Recommended",
+    "optional": "Conditional",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "goTo": "Open",
+    "voivodeships": {
+      "all": "All voivodeships",
+      "mazowieckie": "Masovian (Warsaw)",
+      "malopolskie": "Lesser Poland (Kraków)",
+      "dolnoslaskie": "Lower Silesian (Wrocław)",
+      "pomorskie": "Pomeranian (Gdańsk)",
+      "wielkopolskie": "Greater Poland (Poznań)",
+      "lodzkie": "Łódź Voivodeship (Łódź)",
+      "podlaskie": "Podlaskie (Białystok)",
+      "slaskie": "Silesian (Katowice)",
+      "warminsko_mazurskie": "Warmian-Masurian (Olsztyn)",
+      "podkarpackie": "Subcarpathian (Rzeszów)",
+      "kujawsko_pomorskie": "Kuyavian-Pomeranian (Bydgoszcz)",
+      "lubelskie": "Lublin Voivodeship (Lublin)",
+      "zachodniopomorskie": "West Pomeranian (Szczecin)",
+      "opolskie": "Opole Voivodeship (Opole)",
+      "lubuskie": "Lubusz Voivodeship (Gorzów)",
+      "swietokrzyskie": "Świętokrzyskie (Kielce)"
+    }
+  },
+  "footer": {
+    "disclaimerTitle": "Disclaimer",
+    "disclaimerText": "This is a community-maintained knowledge base, not official legal advice. Always cross-check critical requirements with the official Act on Foreigners (ISAP / SIP LEX) and MOS portal.",
+    "privacyNote": "All community notes and statistics are strictly anonymized: no user identifiers, no links to individual messages, and no hardcoded bank IBANs.",
+    "lastGlobalCheck": "Updated with 2025–2026 data (December 2026)",
+    "aboutLink": "About & Sources",
+    "chatLink": "Community Chat"
+  }
+}
