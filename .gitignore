@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Raw Telegram chat dump — NEVER commit personal data or raw exports
+rezydent_unia_dump/
+ChatExport*/
+result.json
+
+# Local environment & logs
+.env
+.env.*
+*.log
+npm-debug.log*
+
+# Coverage & test artifacts
+coverage/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
