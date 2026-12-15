@@ -11,7 +11,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "extract-stats": "node scripts/extract-stats.mjs --write",
-    "deploy": "npm run build && gh-pages -d dist"
+    "deploy": "npm run build && gh-pages-clean && echo Publishing dist/ to gh-pages branch... && gh-pages -d dist --nojekyll"
   },
   "dependencies": {
     "i18next": "^25.0.0",
